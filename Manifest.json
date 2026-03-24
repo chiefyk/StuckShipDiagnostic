@@ -1,0 +1,13 @@
+{
+  "name": "Stuck Ship Diagnostic",
+  "version": "1.0",
+  "description": "Detects merchant and convoy ships whose movement scheduler has dropped them, causing them to freeze. Also detects spawned warship groups with no movement orders. Logs to output_log.txt with [StuckShipDiag] prefix.",
+  "author": "Chiefyk",
+  "supportedGameVersions": [
+    "2025.1.1"
+  ],
+  "assemblyName": "StuckShipDiagnostic",
+  "permissions": [
+    "Reflection"
+  ]
+}

@@ -1,0 +1,5 @@
+{
+    "stuckThresholdSeconds": 15.0,
+    "relogCooldownSeconds": 30.0,
+    "spawnedStuckThreshold": 25.0
+}
